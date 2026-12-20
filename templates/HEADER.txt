@@ -1,0 +1,11 @@
+Komodo Source License (KSL) 1.0 — Indonesian Pride
+
+Copyright (c) <TAHUN> <PEMEGANG HAK CIPTA>
+
+Berlisensi Komodo Source License (KSL). Anda boleh menggunakan, mengubah, dan
+menyebarkan berkas ini sesuai syarat KSL; jika disebarkan atau dijual, source
+code wajib dibuka dengan KSL yang sama. Lihat berkas LICENSE.
+
+Licensed under the Komodo Source License (KSL). You may use, modify, and
+distribute this file under the KSL terms; if distributed or sold, the source
+code must be opened under the same KSL. See the LICENSE file.
