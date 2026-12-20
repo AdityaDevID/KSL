@@ -1,0 +1,364 @@
+KOMODO SOURCE LICENSE (KSL)
+Versi 1.0 / Version 1.0 — Desember 2026 / December 2026
+
+Indonesian Pride — Dibuat dengan bangga di Indonesia
+
+Hak Cipta (c) 2026 Pencipta KSL / KSL Authors
+
+Dokumen ini ditulis dalam dua bahasa. Jika terdapat perbedaan makna,
+versi Bahasa Indonesia yang berlaku (lihat Pasal 11.2).
+This document is written in two languages. If the two differ in meaning,
+the Indonesian version prevails (see Section 11.2).
+
+================================================================================
+BAHASA INDONESIA (VERSI ACUAN)
+================================================================================
+
+Dengan menggunakan, menyalin, mengubah, atau menyebarkan Karya ini, Anda
+menyetujui syarat-syarat berikut.
+
+PASAL 1 — DEFINISI
+
+1.1  "Karya" adalah perangkat lunak, source code, website, aplikasi,
+     dokumentasi, aset, atau materi lain yang disertai lisensi ini.
+
+1.2  "Source Code" adalah bentuk Karya yang lazim digunakan untuk melakukan
+     modifikasi, termasuk skrip build dan berkas konfigurasi yang diperlukan
+     untuk membangun, memasang, dan menjalankan Karya.
+
+1.3  "Karya Turunan" adalah karya apa pun yang berisi, disalin dari, atau
+     diadaptasi dari seluruh atau sebagian Karya, termasuk fork, modifikasi,
+     terjemahan, dan port ke bahasa pemrograman atau platform lain. Karya
+     terpisah yang hanya berkomunikasi dengan Karya melalui antarmuka umum
+     (misalnya API, protokol jaringan, atau baris perintah) dan tidak
+     menyalin kode Karya bukan Karya Turunan.
+
+1.4  "Penyebaran" adalah menjual, membagikan, mengunggah, menerbitkan, atau
+     memberikan salinan Karya atau Karya Turunan (dalam bentuk source maupun
+     binary) kepada pihak lain, atau menyediakan Karya atau Karya Turunan
+     untuk dijalankan atau diakses pihak lain melalui jaringan (misalnya
+     website, aplikasi, layanan SaaS, bot, atau API).
+
+1.5  "Pemakaian Internal" adalah menjalankan atau memodifikasi Karya hanya
+     untuk keperluan Anda sendiri atau di dalam organisasi Anda, tanpa
+     Penyebaran.
+
+1.6  "Anda" adalah setiap orang atau badan yang menggunakan hak berdasarkan
+     lisensi ini. "Pencipta" adalah pemegang hak cipta yang tercantum pada
+     Karya.
+
+PASAL 2 — PEMBERIAN HAK
+
+Pencipta memberi Anda hak yang berlaku di seluruh dunia, non-eksklusif, dan
+bebas royalti untuk menggunakan Karya untuk tujuan apa pun (termasuk
+komersial), menyalin, memodifikasi, dan menyebarkannya, dengan tunduk pada
+syarat-syarat lisensi ini. Tidak ada pembatasan berdasarkan kewarganegaraan,
+domisili, atau bidang usaha: siapa pun, di mana pun, boleh memakai Karya ini.
+
+PASAL 3 — PEMAKAIAN INTERNAL
+
+3.1  Pemakaian Internal diperbolehkan, termasuk menjaga modifikasi Anda tetap
+     tertutup (tidak dipublikasikan).
+
+3.2  Walaupun tertutup, setiap salinan Karya atau Karya Turunan yang Anda
+     simpan atau gunakan wajib tetap menyertakan berkas LICENSE KSL ini secara
+     utuh beserta pemberitahuan hak cipta asli.
+
+PASAL 4 — COPYLEFT (KEWAJIBAN SAAT PENYEBARAN)
+
+4.1  Jika Anda melakukan Penyebaran Karya atau Karya Turunan, termasuk
+     menjualnya, Anda wajib:
+
+     (a) membuka Source Code lengkap dari Karya Turunan itu kepada semua
+         penerima dan pengguna, tanpa biaya selain biaya wajar untuk media
+         atau pengiriman; untuk Penyebaran melalui jaringan, sediakan tautan
+         unduhan Source Code yang mudah ditemukan;
+
+     (b) melisensikan seluruh Karya Turunan di bawah KSL ini (versi 1.0 atau
+         versi KSL yang lebih baru), tanpa pembatasan tambahan; dan
+
+     (c) menyertakan berkas LICENSE ini secara utuh.
+
+4.2  Menjual diperbolehkan dan harganya bebas ditentukan, tetapi penjual tidak
+     boleh melarang pembeli untuk menyalin, mengubah, atau membagikan ulang
+     Source Code di bawah KSL.
+
+4.3  Kode pihak ketiga yang digabungkan ke dalam Karya Turunan harus
+     berlisensi yang mengizinkan penggabungan tersebut, dan Anda bertanggung
+     jawab memastikannya. Kode berlisensi permisif (misalnya MIT, BSD, atau
+     Apache-2.0) boleh disertakan dengan tetap mempertahankan
+     pemberitahuan lisensinya masing-masing.
+
+4.4  Karya terpisah sebagaimana dimaksud Pasal 1.3 tidak wajib dilisensikan
+     di bawah KSL.
+
+PASAL 5 — ATRIBUSI DAN IDENTITAS INDONESIA
+
+5.1  Anda wajib mempertahankan semua pemberitahuan hak cipta, atribusi,
+     berkas NOTICE, dan referensi lisensi yang ada pada Karya.
+
+5.2  Pada setiap Karya Turunan yang disebarkan, Anda wajib menampilkan
+     pemberitahuan berikut:
+
+         "Berlisensi Komodo Source License (KSL) — Indonesian Pride"
+
+     pada berkas README dan, untuk website atau aplikasi yang memiliki
+     tampilan bagi pengguna, pada halaman "Tentang", footer, atau layar
+     informasi; untuk aplikasi baris perintah, pada keluaran bantuan atau
+     versi (misalnya --version).
+
+5.3  Karya Turunan wajib menyebutkan asalnya: nama Karya asli dan Penciptanya
+     (contoh: "Berdasarkan <nama Karya> oleh <Pencipta>"). Dilarang mengaku
+     sebagai pencipta asli Karya.
+
+5.4  Tanda KSL pada suatu Karya berarti Karya itu dibuat oleh orang
+     Indonesia, atau oleh pihak yang secara sadar menandainya dengan lisensi
+     milik Indonesia ini. Pernyataan "Dibuat dengan bangga di Indonesia"
+     hanya digunakan oleh pihak yang memang berasal dari atau berada di
+     Indonesia; pihak lain cukup menggunakan pemberitahuan pada Pasal 5.2.
+
+5.5  Nama "Komodo Source License", singkatan "KSL", dan logo KSL boleh
+     digunakan untuk menandai Karya yang benar-benar berlisensi KSL. Dilarang
+     menggunakannya pada karya yang tidak berlisensi KSL atau dengan cara
+     yang menyiratkan dukungan resmi dari Pencipta tanpa izin tertulis.
+
+PASAL 6 — TANPA PEMBATASAN TAMBAHAN
+
+Anda tidak boleh menambahkan syarat atau pembatasan lain yang mengurangi hak
+yang diberikan kepada penerima berdasarkan lisensi ini.
+
+PASAL 7 — PATEN
+
+Setiap kontributor memberi Anda lisensi paten yang berlaku di seluruh dunia,
+non-eksklusif, dan bebas royalti atas klaim paten yang pasti dilanggar oleh
+kontribusinya terhadap Karya. Jika Anda mengajukan gugatan paten terhadap
+pihak mana pun atas dasar Karya, lisensi paten yang diberikan kepada Anda
+berakhir sejak tanggal gugatan diajukan.
+
+PASAL 8 — PENGAKHIRAN
+
+8.1  Jika Anda melanggar lisensi ini, hak Anda berdasarkan lisensi ini
+     berakhir secara otomatis.
+
+8.2  Hak Anda dipulihkan jika dalam 30 (tiga puluh) hari sejak Anda
+     mengetahui pelanggaran tersebut atau menerima pemberitahuan dari
+     Pencipta, Anda menghentikan dan memperbaiki pelanggaran itu sepenuhnya.
+     Pemulihan ini tidak berlaku untuk pelanggaran yang diulangi.
+
+8.3  Pihak yang menerima salinan Karya dari Anda tidak terdampak oleh
+     pengakhiran hak Anda, selama mereka sendiri mematuhi lisensi ini.
+
+PASAL 9 — TANPA GARANSI
+
+KARYA DISEDIAKAN "APA ADANYA" (AS IS), TANPA JAMINAN DALAM BENTUK APA PUN,
+BAIK TERSURAT MAUPUN TERSIRAT, TERMASUK NAMUN TIDAK TERBATAS PADA JAMINAN
+KELAYAKAN UNTUK DIPERDAGANGKAN, KESESUAIAN UNTUK TUJUAN TERTENTU, DAN
+NON-PELANGGARAN HAK.
+
+PASAL 10 — BATASAN TANGGUNG JAWAB
+
+SEJAUH DIIZINKAN OLEH HUKUM, PENCIPTA DAN KONTRIBUTOR TIDAK BERTANGGUNG JAWAB
+ATAS KLAIM, KERUSAKAN, ATAU KEWAJIBAN LAIN, BAIK DALAM TINDAKAN KONTRAK,
+PERBUATAN MELAWAN HUKUM, ATAU LAINNYA, YANG TIMBUL DARI ATAU TERKAIT DENGAN
+KARYA ATAU PENGGUNAAN KARYA.
+
+PASAL 11 — HUKUM DAN PENAFSIRAN
+
+11.1 Lisensi ini diatur oleh hukum Republik Indonesia, tanpa mengurangi
+     ketentuan hukum wajib di negara tempat Anda berada.
+
+11.2 Jika terdapat perbedaan makna antara versi Bahasa Indonesia dan versi
+     Bahasa Inggris, versi Bahasa Indonesia yang berlaku.
+
+11.3 Jika suatu ketentuan dinyatakan tidak dapat diberlakukan, ketentuan
+     lainnya tetap berlaku.
+
+PASAL 12 — VERSI
+
+Pencipta KSL dapat menerbitkan versi baru lisensi ini. Karya dapat
+dinyatakan berlisensi "KSL 1.0 atau versi yang lebih baru". Jika tidak ada
+pernyataan demikian, hanya versi lisensi ini yang berlaku.
+
+PASAL 13 — TEKS LISENSI
+
+Teks lisensi ini boleh disalin secara utuh tanpa perubahan untuk digunakan
+pada Karya Anda. Teks yang dimodifikasi tidak boleh memakai nama "Komodo
+Source License" atau "KSL".
+
+================================================================================
+ENGLISH (TRANSLATION)
+================================================================================
+
+By using, copying, modifying, or distributing this Work, you agree to the
+following terms.
+
+SECTION 1 — DEFINITIONS
+
+1.1  "Work" means software, source code, websites, applications,
+     documentation, assets, or any other material accompanied by this
+     license.
+
+1.2  "Source Code" means the preferred form of the Work for making
+     modifications, including the build scripts and configuration files
+     needed to build, install, and run the Work.
+
+1.3  "Derivative Work" means any work that contains, is copied from, or is
+     adapted from all or part of the Work, including forks, modifications,
+     translations, and ports to other programming languages or platforms.
+     A separate work that only communicates with the Work through common
+     interfaces (such as an API, a network protocol, or a command line) and
+     does not copy the Work's code is not a Derivative Work.
+
+1.4  "Distribution" means selling, sharing, uploading, publishing, or
+     giving copies of the Work or a Derivative Work (in source or binary
+     form) to others, or making the Work or a Derivative Work available for
+     others to run or access over a network (for example a website,
+     application, SaaS offering, bot, or API).
+
+1.5  "Internal Use" means running or modifying the Work solely for your own
+     purposes or within your own organization, without Distribution.
+
+1.6  "You" means any person or entity exercising rights under this license.
+     "Author" means the copyright holder named on the Work.
+
+SECTION 2 — GRANT OF RIGHTS
+
+The Author grants You a worldwide, non-exclusive, royalty-free right to use
+the Work for any purpose (including commercial use), to copy, modify, and
+distribute it, subject to the terms of this license. There is no restriction
+based on nationality, residence, or field of endeavor: anyone, anywhere, may
+use this Work.
+
+SECTION 3 — INTERNAL USE
+
+3.1  Internal Use is permitted, including keeping Your modifications private
+     (unpublished).
+
+3.2  Even when kept private, every copy of the Work or a Derivative Work that
+     You keep or use must still include this KSL LICENSE file in full,
+     together with the original copyright notices.
+
+SECTION 4 — COPYLEFT (OBLIGATIONS UPON DISTRIBUTION)
+
+4.1  If You perform Distribution of the Work or a Derivative Work, including
+     selling it, You must:
+
+     (a) make the complete Source Code of that Derivative Work available to
+         all recipients and users, at no charge other than a reasonable fee
+         for media or delivery; for Distribution over a network, provide a
+         prominent link to download the Source Code;
+
+     (b) license the entire Derivative Work under this KSL (version 1.0 or a
+         later version of KSL), with no additional restrictions; and
+
+     (c) include this LICENSE file in full.
+
+4.2  Selling is permitted and the price is up to You, but a seller may not
+     prohibit buyers from copying, modifying, or redistributing the Source
+     Code under KSL.
+
+4.3  Third-party code combined into a Derivative Work must be under a license
+     that permits such combination, and You are responsible for ensuring
+     this. Permissively licensed code (such as MIT, BSD, or Apache-2.0) may be
+     included provided its own license notices are preserved.
+
+4.4  Separate works as described in Section 1.3 are not required to be
+     licensed under KSL.
+
+SECTION 5 — ATTRIBUTION AND INDONESIAN IDENTITY
+
+5.1  You must preserve all copyright notices, attributions, NOTICE files, and
+     license references present in the Work.
+
+5.2  In every Derivative Work You distribute, You must display the following
+     notice:
+
+         "Licensed under the Komodo Source License (KSL) — Indonesian Pride"
+
+     in the README file and, for websites or applications with a user
+     interface, on an "About" page, footer, or information screen; for
+     command-line applications, in the help or version output (for example
+     --version).
+
+5.3  A Derivative Work must state its origin: the name of the original Work
+     and its Author (for example, "Based on <Work name> by <Author>"). You
+     may not claim to be the original creator of the Work.
+
+5.4  The KSL mark on a Work means the Work was made by Indonesians, or by
+     parties who knowingly mark it with this Indonesian license. The
+     statement "Dibuat dengan bangga di Indonesia" (Made with pride in
+     Indonesia) is to be used only by parties who are actually from or
+     located in Indonesia; others simply use the notice in Section 5.2.
+
+5.5  The name "Komodo Source License", the abbreviation "KSL", and the KSL
+     logo may be used to mark Works that are actually licensed under KSL.
+     You may not use them on works that are not licensed under KSL, or in a
+     way that implies official endorsement by the Author without written
+     permission.
+
+SECTION 6 — NO ADDITIONAL RESTRICTIONS
+
+You may not add other terms or restrictions that reduce the rights granted to
+recipients under this license.
+
+SECTION 7 — PATENTS
+
+Each contributor grants You a worldwide, non-exclusive, royalty-free patent
+license under patent claims necessarily infringed by their contribution to
+the Work. If You file a patent lawsuit against anyone alleging that the Work
+infringes a patent, the patent license granted to You ends on the date the
+lawsuit is filed.
+
+SECTION 8 — TERMINATION
+
+8.1  If You violate this license, Your rights under it terminate
+     automatically.
+
+8.2  Your rights are reinstated if, within 30 (thirty) days after You become
+     aware of the violation or receive notice from the Author, You stop and
+     fully cure the violation. This reinstatement does not apply to repeated
+     violations.
+
+8.3  Parties who received copies of the Work from You are not affected by the
+     termination of Your rights, as long as they themselves comply with this
+     license.
+
+SECTION 9 — NO WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+SECTION 10 — LIMITATION OF LIABILITY
+
+TO THE EXTENT PERMITTED BY LAW, THE AUTHOR AND CONTRIBUTORS SHALL NOT BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+WORK OR THE USE OF THE WORK.
+
+SECTION 11 — GOVERNING LAW AND INTERPRETATION
+
+11.1 This license is governed by the laws of the Republic of Indonesia,
+     without prejudice to mandatory laws of the place where You are located.
+
+11.2 If the Indonesian and English versions differ in meaning, the Indonesian
+     version prevails.
+
+11.3 If any provision is held unenforceable, the remaining provisions remain
+     in effect.
+
+SECTION 12 — VERSIONS
+
+The authors of KSL may publish new versions of this license. A Work may be
+declared as licensed under "KSL 1.0 or any later version". Without such a
+declaration, only this version of the license applies.
+
+SECTION 13 — LICENSE TEXT
+
+This license text may be copied verbatim, without changes, for use with Your
+Work. A modified text may not use the name "Komodo Source License" or "KSL".
+
+================================================================================
+Komodo Source License (KSL) 1.0 — Indonesian Pride
+Dibuat dengan bangga di Indonesia
+================================================================================
